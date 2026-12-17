@@ -1,0 +1,52 @@
+.httpExchange{margin:19px 0;border:1px solid #38374b;border-radius:12px;background:#10101a;overflow:hidden;scroll-margin-top:100px;container-type:inline-size;min-width:0}
+.httpExchange:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.wireBar,.wireActions,.wireActions a,.wireActions button,.wireLabel,.wireJump{display:flex;align-items:center}
+.wireBar{background:#1d1c2b;border-bottom:1px solid #343247;justify-content:space-between;gap:4px 12px;padding:6px 14px 6px 18px;flex-wrap:wrap}
+.wireBar strong{font-size:.93rem;letter-spacing:-.02em;font-weight:640}
+.wireActions{gap:3px}
+.wireActions a,.wireActions button{border-radius:5px;justify-content:center;color:#c8c5d9;gap:7px;min-height:34px;min-width:34px;padding:0 6px;font-size:.82rem}
+.wireActions :is(a,button):hover{color:white;background:#343049}
+.wirePair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#101019}
+.wireBlock{padding:15px 17px;min-width:0;--accent:#c6adff}
+.wireBlock.inbound{border-left:1px solid #302e42;--accent:var(--mint)}
+.wireLabel,.wireNote strong{color:var(--accent);font:700 .735rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.wireLabel span{font:600 1.18rem/1 Inter;margin-right:6px}
+.httpExchange pre,.httpExchange code{font: .855rem/1.63 var(--mono);color:#edeafa;white-space:pre-wrap;word-break:normal;overflow-wrap:anywhere;padding:0;letter-spacing:-.015em}
+.httpExchange pre{margin:10px 0 0}
+.httpExchange i{font-style:normal;color:#a9aac3}
+.httpExchange code b{color:var(--accent);font-weight:700}
+.wireHeader{color:#c7c9df}
+.wireNote{padding:13px 18px 0;border-top:1px solid #302e42}
+.wireNote strong{color:#c5b3f4}
+.reading .httpExchange .wireNote p{font-size:.94rem;line-height:1.58;color:#dad8eb;margin:4px 0 0}
+.httpExchange small{display:block;font-size:.75rem;line-height:1.5;padding:11px 18px 15px;color:#a6a6bf}
+.wireJump{font-size:.9rem;gap:10px;margin:12px 0 18px;flex-wrap:wrap;color:#cbc8dc}
+.wireJump select{min-width:0;max-width:100%;flex:1 1 190px;cursor:pointer;border:1px solid #3a3650;border-radius:8px;background:#191824;padding:9px 12px;font-size:.88rem}
+.wireJump span{font-weight:600}
+@container(max-width:626px){
+ .wirePair{grid-template-columns:minmax(0,1fr)}
+ .wireBlock.inbound{border-left:0;border-top:1px solid #302e42}
+ .wireBlock{padding:13px 15px}
+ .wireBar{padding:6px 9px 6px 14px}
+ .wireNote{padding:11px 14px 0}
+ .httpExchange small{padding:10px 14px 13px}
+}
+@container(max-width:360px){
+ .wireBar{gap:0;padding-right:5px}
+ .wireBar strong{font-size:.84rem}
+ .wireActions{gap:0}
+ .wireActions button{font-size:0;gap:0}
+ .httpExchange pre,.httpExchange code{font-size:.81rem}
+}
+@media print{
+ .wireJump,.wireActions{display:none}
+ .httpExchange{overflow:visible;break-inside:avoid;container-type:normal}
+ .httpExchange pre,.httpExchange code{font-size:9pt}
+ .wireBar,.wireNote,.wireBlock.inbound,.httpExchange{border-color:#aaa}
+ .concept[open]{break-inside:auto}
+ .concept summary,.guideExample{break-after:avoid}
+}
+
+.wireTitle{display:none}
+.wireTarget .wireTitle{display:block;padding:12px 16px;font-weight:620;letter-spacing:-.015em;color:#d5c3ff;background:#28233a;overflow-wrap:anywhere}
+@media print{.wireTarget .wireTitle{display:none}}

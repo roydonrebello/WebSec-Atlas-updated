@@ -1,0 +1,67 @@
+.statLink{display:flex;align-items:center;gap:8px}.statLink:hover,.relatedCases a:hover{color:var(--violet)}
+.bar{gap:clamp(16px,2vw,38px)}
+nav{gap:clamp(13px,1.35vw,24px)}
+nav a{white-space:nowrap}
+.caseShortcut{margin-top:15px}
+.catalog{max-width:1100px}
+.catalog .sectionTitle{margin-bottom:28px}
+.catalog .sectionTitle h1{margin-top:6px}
+.catalog .sectionTitle p{max-width:740px}
+.caseTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.caseTabs a{border-radius:13px;background:#161620;border:1px solid var(--line);padding:17px 19px}
+.caseTabs a:hover{border-color:#8060bf}
+.caseTabs a[aria-current]{background:#241d38;border-color:#9d7fea}
+.caseTabs strong{display:flex;gap:9px;align-items:center;font-size:1.03rem;font-weight:610;letter-spacing:-.018em}
+.caseTabs svg{color:var(--violet)}.caseTabs a:nth-child(2) svg{color:#6abcf2}.caseTabs a:nth-child(3) svg{color:#ffbf7a}.caseTabs a:nth-child(4) svg{color:var(--mint)}.caseTabs a:nth-child(5) svg{color:#f4a7dc}
+.caseTabs span{display:block;font-size:.83rem;margin-top:10px;color:#bbbaca}
+.caseTabs .progress{margin:10px 0 1px;height:4px;background:#353448}
+.caseTabs .progress i{background:var(--mint)}
+.caseFilters{display:grid;grid-template-columns:minmax(0,1fr) 193px auto;align-items:center;gap:18px;margin:26px 0 20px}
+.caseFilters select{margin:0;height:46px;padding:0 36px 0 16px;background:var(--panel);border-color:#303041;font-size:.935rem}
+.caseFilters .field:focus-within,.caseFilters select:focus-visible{outline:2px solid var(--violet)}
+.caseFilters input[type=search]{font-size:.95rem}
+.caseInfo{margin:0 0 12px}
+#moreSections[hidden]{display:none}
+.caseGroup summary b{font:600 .78rem/1.4 var(--mono);color:#c4a5ff;background:#2d2445;display:inline-block;padding:3px 8px;border-radius:5px;margin-right:12px;letter-spacing:.012em}
+.caseGroup summary{padding:16px 21px}
+.caseTop{display:flex;align-items:center;gap:15px;padding:0 22px;border-top:1px solid var(--line)}
+.caseTop:hover{background:#1b1929}
+.caseTop input{cursor:pointer;flex:none;accent-color:var(--violet);height:17px;width:17px;margin:0}
+.caseTop button{flex:1;text-align:left;display:grid;grid-template-columns:106px 1fr 14px;align-items:center;gap:12px;padding:15px 0;min-width:0;font-size:.94rem;font-weight:470;line-height:1.5;color:#dcdbe8}
+.caseTop button:focus-visible{outline-offset:0;border-radius:4px}
+.caseTop button i{border:solid #a29ab9;border-width:0 1.75px 1.75px 0;width:7px;height:7px;transform:rotate(-45deg)}
+.caseTop button[aria-expanded=true] i{transform:rotate(45deg)}
+.caseTop button[aria-expanded=true]{color:#e5d9ff}
+.caseTop .identifier,.relatedCases a span{font:.815rem var(--mono);letter-spacing:.015em;color:#bba5ef}
+.caseTop input:checked+button,.caseTop input:checked+button span{color:var(--mint)}
+.caseNotes{padding:6px 48px 26px 172px;animation:rise .22s ease-out}
+.caseNotes .eyebrow{font-size:.72rem}
+.caseNotes h3{margin:15px 0 4px;font-size:1rem;letter-spacing:-.01em}
+.caseNotes p,.sourceInfo p{font-size:.945rem;line-height:1.67;color:#bdbccf;max-width:770px}
+.caseStudy{margin-top:18px;padding:15px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;border:1px solid #37314c;background:#1d192e;border-radius:10px}
+.caseStudy div a{display:flex;gap:9px;align-items:center;color:#d3bfff;font-weight:580;margin-top:3px}
+.caseStudy div a:hover{text-decoration:underline}.caseStudy small{font-size:.8rem}
+.caseStudy .btn{min-height:39px;font-size:.91rem;padding:0 16px}
+.sourceInfo{margin:28px 3px 0;color:#bca6ee}.sourceInfo summary{font-weight:500;font-size:.94rem}.sourceInfo p{margin-top:9px}
+.relatedCases{margin:25px 0;background:#171624;border:1px solid #323045;border-radius:12px;overflow:hidden}
+.relatedCases summary{padding:16px 18px;color:#d0bcff}.relatedCases summary svg{margin:0 5px}
+.relatedCases summary span{font: .87rem var(--mono);float:right;padding-top:4px}
+.relatedCases a{display:grid;grid-template-columns:112px 1fr;gap:12px;color:#d6d5e4;align-items:baseline;font-size:.92rem;padding:13px 18px;border-top:1px solid var(--line)}
+@media(min-width:881px) and (max-width:1320px){
+ .bar{gap:18px}.tools{gap:14px}.search{width:38px;justify-content:center;padding:0}.search span,.search kbd{display:none}
+ nav{gap:16px}nav a{font-size:.885rem;gap:6px}
+}
+@media(min-width:881px) and (max-width:1090px){nav a svg{display:none}nav{gap:14px}.brand{font-size:1.25rem}.bar{gap:16px}}
+@media(max-width:1000px){.caseTabs{gap:8px}.caseTabs a{padding:15px 13px}.caseTabs span{font-size:.78rem}.caseNotes{padding-left:53px}}
+@media(max-width:880px){.bar{gap:0}nav{gap:0}nav a{font-size:.89rem}nav a svg{display:none}.caseTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.caseTabs a:first-child{grid-column:1/-1;display:flex;align-items:center;gap:14px}.caseTabs a:first-child span{margin:0}.caseTabs a:first-child .progress{flex:1;margin:0}}
+@media(max-width:710px){
+ nav{overflow-x:auto;gap:15px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{font-size:.84rem}
+ .stats .labStat{display:none}.caseFilters{grid-template-columns:1fr auto;gap:12px}.caseFilters .field{grid-column:1/-1}
+ .caseTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.caseTabs a{padding:13px}.caseTabs strong{font-size:.95rem}.caseTabs span{margin-top:6px}
+ .caseGroup summary{padding:14px;font-size:.94rem}.caseGroup summary small{font-size:.75rem}.caseGroup summary b{margin-right:8px;font-size:.735rem}
+ .caseTop{align-items:flex-start;padding:0 14px;gap:11px}.caseTop input{margin-top:15px}.caseTop button{grid-template-columns:1fr 12px;gap:4px 12px;padding:15px 0}
+ .caseTop button span+span{grid-column:1}.caseTop button i{grid-column:2;grid-row:1/3}.caseNotes{padding:0 14px 18px 42px}.caseStudy{align-items:flex-start;flex-direction:column;padding:12px}
+ .caseInfo{gap:12px}.caseInfo small{font-size:.75rem}.caseInfo button{font-size:.78rem;flex:none}.relatedCases a{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:480px){nav{gap:14px;justify-content:flex-start}.caseGroup summary small{display:none}.caseGroup summary:after{margin-left:auto}.caseTabs a:first-child{gap:9px}.caseTabs a:first-child .progress{min-width:16px}}
+@media print{.caseTabs,.caseFilters,.caseInfo,.caseStudy .btn{display:none}.caseTop{break-inside:avoid}}
